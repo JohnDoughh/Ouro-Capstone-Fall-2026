@@ -1,5 +1,10 @@
 # Current Status
 
+Integration candidate update, November 29, 2026: see
+[Combined handoff](docs/COMBINED_HANDOFF.md) for the current three-lane test path,
+remaining approval gates and limitations. The September inventory below is
+historical and must not be read as the final integrated capability list.
+
 Status date: 2026-09-24  
 Repository phase: public-safe v0.1 research scaffold  
 Research status: no real participant data has been approved or collected
